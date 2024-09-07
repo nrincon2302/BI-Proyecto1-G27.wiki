@@ -9,6 +9,7 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 - [Video](https://youtu.be/QtHfDEEWhAM)
 
 **Disclaimer:** Los datos de validación etiquetados se encuentran en formato XLSX y CSV.
+
 **Disclaimer 2:** Los datos procesados utilizados para el entrenamiento de los modelos se encuentran comprimidos en ZIP
 
 
