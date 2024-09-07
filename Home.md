@@ -4,7 +4,11 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 ## Etapa 1
 - [Documento](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/docs/BI_Proy1_Etapa1_G27%20(Informe).pdf)
+- [Notebook de Desarrollo](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/BI_Proy1_Etapa1_G27.ipynb)
 - [Conjuntos de datos](https://github.com/nrincon2302/BI-Proyecto1-G27/tree/main/source)
 - [Video](https://youtu.be/QtHfDEEWhAM)
+
+**Disclaimer:** Los datos de validación etiquetados se encuentran en formato XLSX y CSV.
+**Disclaimer 2:** Los datos procesados utilizados para el entrenamiento de los modelos se encuentran comprimidos en ZIP
 
 
