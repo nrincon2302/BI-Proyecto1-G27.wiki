@@ -6,7 +6,7 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 - [Documento](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/docs/BI_Proy1_Etapa1_G27%20(Informe).pdf)
 - [Notebook de Desarrollo](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/BI_Proy1_Etapa1_G27.ipynb)
 - [Datos Procesados](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/datos_procesados.zip)
-- [Datos Etiquetados] (https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/predicciones.csv)
+- [Datos Etiquetados](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/predicciones.csv)
 - [Video](https://youtu.be/QtHfDEEWhAM)
 
 **Disclaimer:** Los datos de validación etiquetados se encuentran en formato XLSX y CSV.
