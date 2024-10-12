@@ -13,4 +13,8 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 **Disclaimer 2:** Los datos procesados utilizados para el entrenamiento de los modelos se encuentran comprimidos en ZIP
 
-
+## Etapa 
+- [Documento]()
+- [Datos Procesados](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/datos_procesados.zip)
+- [Datos Etiquetados](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/predicciones.csv)
+- [Video]()
