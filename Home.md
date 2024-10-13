@@ -19,3 +19,6 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 - [Datos Etiquetados](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/predicciones.csv)
 - [Video](https://youtu.be/BtgGqRjJCRk)
 - [Instrucciones de Ejecución](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/backend/README.md)
+- [Datos para Predicción (Tamaño Prueba)](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/data/etapa2/predict_small.csv)
+- [Datos para Predicción (Tamaño Grande)](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/data/etapa2/TestODScat_345_SINETIQUETAR.csv)
+- [Datos para Reentrenamiento](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/data/etapa2/retrain_small.csv)
