@@ -17,4 +17,4 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 - [Documento]()
 - [Datos Procesados](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/datos_procesados.zip)
 - [Datos Etiquetados](https://github.com/nrincon2302/BI-Proyecto1-G27/blob/main/source/predicciones.csv)
-- [Video]()
+- [Video](https://youtu.be/BtgGqRjJCRk)
